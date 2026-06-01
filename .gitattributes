@@ -1,0 +1,6 @@
+* text=auto eol=lf
+
+*.keras binary
+*.tflite binary
+*.npz binary
+*.wav binary
